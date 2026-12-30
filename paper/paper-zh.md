@@ -6,6 +6,8 @@
 
 香港 AIGT 人工智能研究院院长　｜　AIGT Artificial Intelligence Research Institute Limited, Hong Kong
 
+DOI: https://doi.org/10.5281/zenodo.25780633
+
 > **只传习性，不传记忆**
 >
 > **研究方向：让 AI 传得轻、传得稳，也守得住底线。**

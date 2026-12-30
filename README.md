@@ -1,5 +1,7 @@
 # AGI Pro: pass on dispositions, not memories
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25780633.svg)](https://doi.org/10.5281/zenodo.25780633)
+
 Code, rules, data and papers for **From AGI to AGI Pro**, a working paper by Jusheng Wu (吴举胜), AIGT Artificial Intelligence Research Institute Limited, Hong Kong.
 
 [Read online](https://agi-pro.pages.dev/en/) · [中文全文](https://agi-pro.pages.dev/) · [Summary / 一页看懂](https://agi-pro.pages.dev/about/) · [中文说明](README.zh-CN.md)
@@ -60,7 +62,9 @@ Replications and refutations are both welcome. Please open an issue.
 
 ## Cite
 
-See [CITATION.cff](CITATION.cff).
+Wu, J. (2026). *From AGI to AGI Pro: inheriting habits rather than memories across agent generations* (v0.2). Zenodo. https://doi.org/10.5281/zenodo.25780633
+
+Metadata: [CITATION.cff](CITATION.cff).
 
 ## Licence
 

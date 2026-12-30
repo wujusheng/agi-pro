@@ -5,6 +5,8 @@
 **Jusheng Wu (吴举胜)**
 Director, AIGT Artificial Intelligence Research Institute Limited, Hong Kong
 
+DOI: https://doi.org/10.5281/zenodo.25780633
+
 > **Pass on dispositions, not memories.** A research direction for AI that is light to inherit, steadier under change, and able to hold a moral line. After 100 generations the inherited habit was still 60 bytes, while the stories were 391 times larger. Rules against harm could be taught, but they faded within about 20 generations once teaching stopped. These are small-world results, not yet tested on large language models.
 
 ## Abstract

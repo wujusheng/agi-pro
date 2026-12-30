@@ -2,6 +2,8 @@
 
 这里是白皮书《从 AGI 到 AGI Pro》的程序、规则、数据和全文。作者吴举胜（Jusheng Wu），香港 AIGT 人工智能研究院院长。
 
+正式编号 DOI：[10.5281/zenodo.25780633](https://doi.org/10.5281/zenodo.25780633)
+
 [在线阅读](https://agi-pro.pages.dev/) · [一页看懂](https://agi-pro.pages.dev/about/) · [English](README.md)
 
 一代人工智能交给下一代时，只传养成的习惯，不传具体的记忆。十轮小世界模拟检验了其中一部分。
