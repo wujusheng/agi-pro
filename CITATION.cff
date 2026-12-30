@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "From AGI to AGI Pro: inheriting habits rather than memories across agent generations"
+type: software
+version: "0.2"
+date-released: 2026-12-30
+authors:
+  - family-names: Wu
+    given-names: Jusheng
+    affiliation: "AIGT Artificial Intelligence Research Institute Limited, Hong Kong"
+url: "https://agi-pro.pages.dev/en/"
+license: MIT
