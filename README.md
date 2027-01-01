@@ -4,7 +4,7 @@
 
 Code, rules, data and papers for **From AGI to AGI Pro**, a working paper by Jusheng Wu (吴举胜, 吳舉勝, Wu Jusheng), AIGT Artificial Intelligence Research Institute Limited, Hong Kong.
 
-Author identity: [ORCID 0009-0001-9904-3427](https://orcid.org/0009-0001-9904-3427) · [Researcher profile / 吴举胜](https://github.com/wujusheng)
+Author identity: [ORCID 0009-0001-9904-3427](https://orcid.org/0009-0001-9904-3427) · [Researcher website / 吴举胜](https://wujusheng.github.io/wujusheng/) · [GitHub profile](https://github.com/wujusheng)
 
 [Read online](https://agi-pro.pages.dev/en/) · [中文全文](https://agi-pro.pages.dev/) · [Summary / 一页看懂](https://agi-pro.pages.dev/about/) · [中文说明](README.zh-CN.md)
 
