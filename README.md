@@ -6,6 +6,8 @@ Code, rules, data and papers for **From AGI to AGI Pro**, a working paper by Jus
 
 [Read online](https://agi-pro.pages.dev/en/) · [中文全文](https://agi-pro.pages.dev/) · [Summary / 一页看懂](https://agi-pro.pages.dev/about/) · [中文说明](README.zh-CN.md)
 
+Essay by the same author (in Chinese): [我们真的能拔掉 AI 的插头吗？ / Can we really unplug AI?](essays/unplug-ai.zh-CN.md), 1 January 2027
+
 The idea: when one generation of an AI agent hands over to the next, it passes on a small set of learned habits and leaves the memories behind. Ten rounds of small simulations test parts of it.
 
 > These are toy worlds with tiny learners. Nothing here has been tested on large language models, and nobody has replicated it independently yet. Several of the author's own hypotheses failed, and those results are included.
