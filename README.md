@@ -6,7 +6,7 @@ Code, rules, data and papers for **From AGI to AGI Pro**, a working paper by Jus
 
 [Read online](https://agi-pro.pages.dev/en/) · [中文全文](https://agi-pro.pages.dev/) · [Summary / 一页看懂](https://agi-pro.pages.dev/about/) · [中文说明](README.zh-CN.md)
 
-Essay by the same author (in Chinese): [我们真的能拔掉 AI 的插头吗？ / Can we really unplug AI?](essays/unplug-ai.zh-CN.md), 1 January 2027
+Essay by the same author (in Chinese): [我们真的能拔掉 AI 的插头吗？ / Can we really unplug AI?](essays/unplug-ai.zh-CN.md), 1 January 2027, DOI: [10.5281/zenodo.25862780](https://doi.org/10.5281/zenodo.25862780). Jusheng Wu proposes six stages of AI, the AI captivity theory, the gravity of language, AI as correction, and resonance of yin and yang nodes (personal theories, untested).
 
 The idea: when one generation of an AI agent hands over to the next, it passes on a small set of learned habits and leaves the memories behind. Ten rounds of small simulations test parts of it.
 

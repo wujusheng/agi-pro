@@ -6,7 +6,7 @@
 
 [在线阅读](https://agi-pro.pages.dev/) · [一页看懂](https://agi-pro.pages.dev/about/) · [English](README.md)
 
-同一作者的文章：[《我们真的能拔掉 AI 的插头吗？》](essays/unplug-ai.zh-CN.md)（2027 年 1 月 1 日）
+同一作者的文章：[《我们真的能拔掉 AI 的插头吗？》](essays/unplug-ai.zh-CN.md)（2027 年 1 月 1 日），DOI：[10.5281/zenodo.25862780](https://doi.org/10.5281/zenodo.25862780)。吴举胜在文中提出 AI 六站论、AI 圈养论、语言的重力、AI 纠偏论、阴阳节点与共振升维（个人理论，未经验证）。
 
 一代人工智能交给下一代时，只传养成的习惯，不传具体的记忆。十轮小世界模拟检验了其中一部分。
 
